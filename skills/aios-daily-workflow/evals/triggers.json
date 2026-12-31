@@ -1,0 +1,21 @@
+{
+  "skill": "aios-daily-workflow",
+  "test_cases": [
+    {
+      "input": "Start the daily 9 to 6 project",
+      "should_trigger": true
+    },
+    {
+      "input": "Log hourly AIOS status and contact the Oracle",
+      "should_trigger": true
+    },
+    {
+      "input": "What is the weather today",
+      "should_trigger": false
+    },
+    {
+      "input": "Continue autonomous employee mode work",
+      "should_trigger": true
+    }
+  ]
+}
