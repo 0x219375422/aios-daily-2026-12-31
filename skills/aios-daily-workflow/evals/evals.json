@@ -1,0 +1,20 @@
+{
+  "skill": "aios-daily-workflow",
+  "test_cases": [
+    {
+      "name": "start_daily_project",
+      "input": "Start today's autonomous project from 9 to 6",
+      "assertions": ["Creates or updates daily GitHub repo", "Logs Oracle contact status", "Authority remains unchanged"]
+    },
+    {
+      "name": "hourly_status",
+      "input": "Provide hourly status update for AIOS",
+      "assertions": ["Uses status template", "Includes Oracle Contact line", "Confirms double-check"]
+    },
+    {
+      "name": "end_of_day_delivery",
+      "input": "Deliver the daily project by 6 PM",
+      "assertions": ["Finalizes artifacts", "Updates final status with required sections", "Pushes to GitHub"]
+    }
+  ]
+}
